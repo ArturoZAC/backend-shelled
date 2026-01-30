@@ -178,8 +178,8 @@
                   role="none">
                   <tr>
                     <td class="esdev-adapt-off" align="left"
-                      style="padding:20px;Margin:0;border-radius:20px 20px 0px 0px;background-color:#E7E7E7"
-                      bgcolor="#E7E7E7">
+                      style="padding:20px;Margin:0;border-radius:20px 20px 0px 0px;background-color:#F9F9F9"
+                      bgcolor="#F9F9F9">
                       <table cellpadding="0" cellspacing="0" class="esdev-mso-table" role="none"
                         style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:560px">
                         <tr>
@@ -311,6 +311,15 @@
                                           href="mailto:{{ $data['email'] }}">{{ $data['email'] }}</a>
                                       </p>
                                     </li>
+                                    @isset($data['company'])
+                                      <li
+                                        style="-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:21px;margin-bottom:15px;color:#666666;font-size:14px">
+                                        <p
+                                          style="Margin:0;font-family:Poppins, sans-serif;line-height:21px;color:#666666;font-size:14px">
+                                          <strong>Empresa:</strong> {{ $data['company'] }}
+                                        </p>
+                                      </li>
+                                    @endisset
                                     @isset($data['phone'])
                                       <li
                                         style="-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:21px;margin-bottom:15px;color:#666666;font-size:14px">
@@ -358,8 +367,8 @@
                   style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;background-color:#ffffff;border-radius:0px 0px 10px 10px;width:600px"
                   role="none">
                   <tr>
-                    <td align="left" bgcolor="#BD8F4D"
-                      style="Margin:0;padding-left:20px;padding-right:20px;padding-top:30px;padding-bottom:30px;background-color:#BD8F4D;border-radius:0px 0px 15px 20px">
+                    <td align="left" bgcolor="#1E2140"
+                      style="Margin:0;padding-left:20px;padding-right:20px;padding-top:30px;padding-bottom:30px;background-color:#1E2140;border-radius:0px 0px 15px 20px">
                       <table cellpadding="0" cellspacing="0" width="100%" role="none"
                         style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px">
                         <tr>
@@ -373,18 +382,18 @@
                                     <tr class="links">
                                       <td align="center" valign="top" width="33.33%"
                                         style="Margin:0;padding-left:5px;padding-right:5px;padding-top:10px;padding-bottom:10px;border:0">
-                                        <a target="_blank" href="https://alphamininggroup.com/"
+                                        <a target="_blank" href="https://lcfclatam.com/"
                                           style="-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;text-decoration:none;display:block;font-family:Poppins, sans-serif;color:#ffffff;font-size:12px;font-weight:normal">Nosotros</a>
                                       </td>
                                       <td align="center" valign="top" width="33.33%"
                                         style="Margin:0;padding-left:5px;padding-right:5px;padding-top:10px;padding-bottom:10px;border:0">
-                                        <a target="_blank" href="https://alphamininggroup.com/#servicios"
-                                          style="-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;text-decoration:none;display:block;font-family:Poppins, sans-serif;color:#ffffff;font-size:12px;font-weight:normal">Servicios</a>
+                                        <a target="_blank" href="https://lcfclatam.com/modelo-gestion"
+                                          style="-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;text-decoration:none;display:block;font-family:Poppins, sans-serif;color:#ffffff;font-size:12px;font-weight:normal">Gestion</a>
                                       </td>
                                       <td align="center" valign="top" width="33.33%"
                                         style="Margin:0;padding-left:5px;padding-right:5px;padding-top:10px;padding-bottom:10px;border:0">
-                                        <a target="_blank" href="https://alphamininggroup.com/#contacto"
-                                          style="-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;text-decoration:none;display:block;font-family:Poppins, sans-serif;color:#ffffff;font-size:12px;font-weight:normal">Contacto</a>
+                                        <a target="_blank" href="https://lcfclatam.com/productos"
+                                          style="-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;text-decoration:none;display:block;font-family:Poppins, sans-serif;color:#ffffff;font-size:12px;font-weight:normal">Productos</a>
                                       </td>
                                     </tr>
                                   </table>

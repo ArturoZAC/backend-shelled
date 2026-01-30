@@ -78,11 +78,18 @@ class MailController extends Controller
    */
   public function enviarContacto(Request $request)
   {
+    // $data = $request->validate([
+    //   'fullName' => 'required|string',
+    //   'email' => 'required|email',
+    //   'message' => 'required|string',
+    //   'captcha' => 'required|string',
+    // ]);
+
     $data = $request->validate([
       'fullName' => 'required|string',
       'email' => 'required|email',
-      // 'phone' => 'required|string',
-      // 'product' => 'required|string',
+      'company' => 'required|string',
+      'phone' => 'required|string',
       'message' => 'required|string',
       'captcha' => 'required|string',
     ]);

@@ -19,7 +19,7 @@ class FormularioContactoMail extends Mailable
 
   public function build()
   {
-    return $this->subject('Nuevo Formulario de Contacto - Alpha Mining')
+    return $this->subject('Nuevo Formulario de Contacto - Lc Fasteners Latam')
       ->view('emails.contacto')
       ->with(['data' => $this->data]);
   }
